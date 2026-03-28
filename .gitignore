@@ -116,5 +116,5 @@ dmypy.json
 .DS_Store
 
 # Data files (if sensitive)
-*.csv
+# *.csv
 *.json
